@@ -1,0 +1,41 @@
+[
+  {
+    "id": "txn-100",
+    "amount": "99,99",
+    "currency": "EUR",
+    "timestamp": "2024-06-01T10:00:00Z",
+    "status": "waiting",
+    "source": "mobile"
+  },
+  {
+    "id": "txn-101",
+    "amount": "-5.00",
+    "currency": "USD",
+    "timestamp": "2024-06-02 09:00:00",
+    "status": "completed",
+    "source": "web"
+  },
+  {
+    "id": "txn-102",
+    "amount": "2500",
+    "currency": "gtq",
+    "timestamp": "02/06/2024 11:00",
+    "status": "pending",
+    "source": "api"
+  },
+  {
+    "amount": "12.30",
+    "currency": "USD",
+    "timestamp": "2024-06-03 22:00:00",
+    "status": "ok",
+    "source": "batch"
+  },
+  {
+    "id": "txn-104",
+    "amount": "100.00",
+    "currency": "usd",
+    "timestamp": "2024-06-04",
+    "status": "error",
+    "source": "mobile"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "estados": {
+    "completed": "SUCCESS",
+    "ok": "SUCCESS",
+    "success": "SUCCESS",
+    "failed": "FAILED",
+    "error": "FAILED",
+    "pending": "PENDING",
+    "waiting": "PENDING"
+  },
+  "fecha_formatos": [
+    "%Y-%m-%d %H:%M:%S",
+    "%d/%m/%Y %H:%M",
+    "%Y-%m-%dT%H:%M:%SZ",
+    "%Y-%m-%d"
+  ]
+}

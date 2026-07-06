@@ -1,0 +1,33 @@
+[
+  {
+    "amount": "-10.00",
+    "currency": "",
+    "timestamp": "2024-13-40 00:00:00",
+    "status": "unknown",
+    "source": "batch"
+  },
+  {
+    "id": "txn-005",
+    "amount": "abc",
+    "currency": "USD",
+    "timestamp": "",
+    "status": "pending",
+    "source": "manual"
+  },
+  {
+    "id": "txn-006",
+    "amount": 25,
+    "currency": "MXN",
+    "timestamp": "2024-05-03",
+    "status": "failed",
+    "source": ""
+  },
+  {
+    "id": "",
+    "amount": 12.5,
+    "currency": "USD",
+    "timestamp": "2024-05-04 08:00:00",
+    "status": "error",
+    "source": "web"
+  }
+]
